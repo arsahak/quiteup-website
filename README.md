@@ -1,14 +1,5 @@
-# Quite Ecommerce
+# QuiteUp Ecommerce
 
-Quite Ecommerce is an online store for beauty, fashion and lifestyle products in Bangladesh.
+QuiteUp Ecommerce is an online store for any type of product.
 
-Live site: [www.shaajs.com](https://www.shaajs.com)
-
-## Run
-
-```bash
-npm install
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000).
+Live site: [www.quiteup.com](https://www.quiteup.com)
